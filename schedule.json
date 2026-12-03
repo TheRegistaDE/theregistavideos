@@ -17,7 +17,7 @@
  },
  "items": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "lang": "de",
    "day": 1,
    "format": "record",
@@ -28,7 +28,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "lang": "en",
    "day": 1,
    "format": "record",
@@ -39,7 +39,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "lang": "de",
    "day": 2,
    "format": "top5",
@@ -50,7 +50,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-04",
    "lang": "en",
    "day": 2,
    "format": "top5",
@@ -61,7 +61,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-05",
    "lang": "de",
    "day": 3,
    "format": "quiz",
@@ -72,7 +72,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-05",
    "lang": "en",
    "day": 3,
    "format": "quiz",
@@ -83,7 +83,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "lang": "de",
    "day": 4,
    "format": "fact",
@@ -94,7 +94,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "lang": "en",
    "day": 4,
    "format": "fact",
@@ -105,7 +105,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "lang": "de",
    "day": 5,
    "format": "story",
@@ -116,7 +116,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "lang": "en",
    "day": 5,
    "format": "story",
@@ -127,7 +127,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "lang": "de",
    "day": 6,
    "format": "record",
@@ -138,7 +138,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "lang": "en",
    "day": 6,
    "format": "record",
@@ -149,7 +149,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "lang": "de",
    "day": 7,
    "format": "top5",
@@ -160,7 +160,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "lang": "en",
    "day": 7,
    "format": "top5",
@@ -171,7 +171,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "lang": "de",
    "day": 8,
    "format": "quiz",
@@ -182,7 +182,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "lang": "en",
    "day": 8,
    "format": "quiz",
@@ -193,7 +193,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "lang": "de",
    "day": 9,
    "format": "fact",
@@ -204,7 +204,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "lang": "en",
    "day": 9,
    "format": "fact",
@@ -215,7 +215,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "lang": "de",
    "day": 10,
    "format": "story",
@@ -226,7 +226,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "lang": "en",
    "day": 10,
    "format": "story",
