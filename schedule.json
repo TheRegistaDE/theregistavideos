@@ -131,6 +131,28 @@
   {
    "date": "2026-12-07",
    "lang": "de",
+   "day": "v2-2",
+   "format": "v2-story",
+   "file": "videos/v2/d7_de.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/TheRegistaDE/theregistavideos@main/videos/v2/d7_de.mp4",
+   "caption": "102 Tore in 100 Spielen 🤯 Harry Kane hat einen fast 60 Jahre alten Bundesliga-Rekord pulverisiert. Wer ist für dich gerade der beste Stürmer der Welt? 👇 #harrykane #fcbayern #bundesliga #rekord #fußball",
+   "youtube_title": "102 Tore in 100 Spielen 🤯 Harry Kane bricht 60 Jahre alten Rekord #shorts",
+   "posted": false
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "en",
+   "day": "v2-2",
+   "format": "v2-story",
+   "file": "videos/v2/d7_en.mp4",
+   "video_url": "https://cdn.jsdelivr.net/gh/TheRegistaDE/theregistavideos@main/videos/v2/d7_en.mp4",
+   "caption": "Lens 1–9 Como 🤯 The biggest away win in Champions League history – from a club that went bankrupt less than 10 years ago. Who gets destroyed like that next? 👇 #como #championsleague #fabregas #football #soccer",
+   "youtube_title": "9-1 AWAY?! 🤯 Como Made Champions League History #shorts",
+   "posted": false
+  },
+  {
+   "date": "hold-2026-12-07",
+   "lang": "de",
    "day": 5,
    "format": "story",
    "file": "videos/day05_de.mp4",
@@ -140,7 +162,7 @@
    "posted": false
   },
   {
-   "date": "2026-12-07",
+   "date": "hold-2026-12-07",
    "lang": "en",
    "day": 5,
    "format": "story",
